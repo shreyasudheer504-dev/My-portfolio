@@ -46,4 +46,4 @@ I aspire to build a career in the technology industry, particularly in Artificia
 
 ---
 
-⭐ Thank you for visiting my portfolio! I appreciate your time and interest in exploring my work.
+ Thank you for visiting my portfolio! I appreciate your time and interest in exploring my work.
