@@ -1,16 +1,16 @@
-# 🌐 Personal Portfolio – Shreya Sudheer U
+#  Personal Portfolio – Shreya Sudheer U
 
-Welcome to my personal portfolio! 👋
+Welcome to my personal portfolio! 
 
 I am Shreya Sudheer U, a Computer Science and Engineering student passionate about technology, problem-solving, and continuous learning. My primary areas of interest include Artificial Intelligence, Machine Learning, Data Science, and Data Analytics.
 
 This portfolio provides an overview of my academic journey, technical skills, projects, internship experience, certifications, and professional interests. It highlights my practical knowledge, learning experiences, and enthusiasm for exploring emerging technologies.
 
-## 🚀 About My Portfolio
+##  About My Portfolio
 
 My portfolio is designed to showcase my technical abilities, academic achievements, and project experiences in one place. It reflects my interest in developing innovative solutions, working with data, and applying technology to solve real-world problems.
 
-## 💻 Technical Interests
+##  Technical Interests
 
 - Artificial Intelligence (AI)
 - Machine Learning (ML)
@@ -20,7 +20,7 @@ My portfolio is designed to showcase my technical abilities, academic achievemen
 - Web Development
 - Problem Solving
 
-## 📂 What You'll Find
+##  What You'll Find
 
 - **About Me:** My introduction, educational background, and career interests.
 - **Technical Skills:** Programming languages, tools, technologies, and technical knowledge.
@@ -29,17 +29,17 @@ My portfolio is designed to showcase my technical abilities, academic achievemen
 - **Certifications:** Courses, certifications, and additional learning achievements.
 - **Contact:** Professional links and contact information.
 
-## 🎯 Career Objective
+##  Career Objective
 
 I aspire to build a career in the technology industry, particularly in Artificial Intelligence, Machine Learning, Data Science, and related domains. I am eager to learn new technologies, enhance my technical expertise, collaborate with teams, and contribute to meaningful projects.
 
-## 🌐 Explore My Portfolio
+##  Explore My Portfolio
 
 **Visit my portfolio website here:**
 
 [Click Here to View My Portfolio](https://tree-frog-b7z2h2.my.canva.site/)
 
-## 🤝 Connect With Me
+##  Connect With Me
 
 - **LinkedIn:** [My LinkedIn Profile](linkedin.com/in/shreya-sudheer-7641b9345/)
 - **GitHub:** [My GitHub Profile](github.com/shreyasudheer504-dev)
