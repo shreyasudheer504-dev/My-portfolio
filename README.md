@@ -41,9 +41,8 @@ I aspire to build a career in the technology industry, particularly in Artificia
 
 ##  Connect With Me
 
-- **LinkedIn:** [My LinkedIn Profile](linkedin.com/in/shreya-sudheer-7641b9345/)
-- **GitHub:** [My GitHub Profile](github.com/shreyasudheer504-dev)
-
+- **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/shreya-sudheer-7641b9345/)
+- **GitHub:** [My GitHub Profile](https://github.com/shreyasudheer504-dev)
 ---
 
  Thank you for visiting my portfolio! I appreciate your time and interest in exploring my work.
