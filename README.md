@@ -4,7 +4,7 @@
 Welcome to my personal portfolio repository. This repository showcases my academic background, technical skills, projects, certifications, and professional interests in Computer Science and Engineering, Artificial Intelligence, Machine Learning, and Data Science.
 
 **Portfolio Website:**  
-Open / Download Updated index.html
+https://shreyasudheer504-dev.github.io/My-portfolio/
 
 ---
 
