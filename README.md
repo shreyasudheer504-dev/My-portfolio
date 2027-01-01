@@ -268,18 +268,32 @@ The personal portfolio website presents professional and academic information th
 ```text
 My-portfolio/
 │
-├── index.html
+├── Assets/
+│   ├── AVENTRON HACKATHON CERTIFICATE.pdf
+│   ├── CERTIFICATE OF AKIASSC’24.pdf
+│   ├── CERTIFICATE OF CHATBOT WORSHOP.pdf
+│   ├── CERTIFICATE OF CodeTrek 25 HACKATHON.pdf
+│   ├── CERTIFICATE OF ENERGY LITERACY.pdf
+│   ├── CERTIFICATE OF INDUSTRIAL VISIT.pdf
+│   ├── CERTIFICATE OF INSPIRIA’25.pdf
+│   ├── CERTIFICATE OF INTERNSHIP.jpg
+│   ├── CERTIFICATE OF RAPID PROTOTYPING .pdf
+│   ├── Coursera (DATA ANALYTICS).pdf
+│   ├── Coursera (EXPLORATORY DATA ANALYSIS FOR MACHINE LEARNING).pdf
+│   ├── Coursera (INTRODUCTION TO DIGITAL MARKETING).pdf
+│   ├── Coursera(FOUNDATION OF DATA SCIENCE).pdf
+│   ├── Coursera(PROMPT ENGINEERING BASICS).pdf
+│   ├── Cyber First Responder .pdf
+│   ├── EnglishScore_Certificate.pdf
+│   ├── ICT internship.pdf
+│   ├── PHOTO & CERTIFICATES.md
+│   ├── VIP VOS CERTIFICATE.pdf
+│   ├── YIP_Certificate_Shreya Sudheer_2026260.pdf
+│   ├── YIP_Certificate_Shreya_1186347 2.pdf
+│   └── profile-photo.png
 │
-├── profile-photo.png
-│
-├── certificates/
-│   ├── certificate-01.pdf
-│   ├── certificate-02.pdf
-│   ├── certificate-03.pdf
-│   ├── ...
-│   └── certificate-20.pdf
-│
-└── README.md
+├── README.md
+└── index.html
 ```
 
 The certificate filenames shown above are illustrative. The actual files should retain their correct names.
